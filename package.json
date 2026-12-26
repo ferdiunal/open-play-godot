@@ -1,0 +1,19 @@
+{
+  "name": "@ferdiunal/open-play-godot",
+  "version": "0.2.0",
+  "description": "Open Play addon for Godot 4: sign-in, matchmaking, rooms, relay and game servers.",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ferdiunal/open-play-godot.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "files": [
+    "addons",
+    "example",
+    "project.godot",
+    "CHANGELOG.md"
+  ]
+}

@@ -21,6 +21,18 @@ func _ready() -> void:
 
 The full guide is in [`addons/open_play/README.md`](addons/open_play/README.md).
 
+### As a package
+
+Every version is also the npm package `@ferdiunal/open-play-godot` on GitHub Packages. GitHub asks for a token with the scope `read:packages` even for public packages; without one, take the zip from [Releases](https://github.com/ferdiunal/open-play-godot/releases). In the folder of your project:
+
+```bash
+npm login --scope=@ferdiunal --auth-type=legacy --registry=https://npm.pkg.github.com   # once; the password is the token
+npm pack @ferdiunal/open-play-godot@0.2.0
+tar -xzf ferdiunal-open-play-godot-0.2.0.tgz --strip-components=1 package/addons
+```
+
+To update, delete `addons/open_play` and run the last two commands with the new version.
+
 ## Example scenes
 
 Open this repository as a Godot project. The scenes read the address and the environment from the command line or from environment variables; see the comment at the top of each script.
