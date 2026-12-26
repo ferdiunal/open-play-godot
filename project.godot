@@ -1,0 +1,20 @@
+; Engine configuration file.
+; Project of the Open Play Godot SDK: it holds the addon (addons/open_play) and
+; the example scenes (example/); the source repository also has the headless
+; tests (tests/). Games copy only addons/open_play into their own project.
+
+config_version=5
+
+[application]
+
+config/name="Open Play Godot SDK"
+run/main_scene="res://example/client.tscn"
+config/features=PackedStringArray("4.7")
+
+[autoload]
+
+OpenPlay="*res://addons/open_play/open_play.gd"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/open_play/plugin.cfg")
