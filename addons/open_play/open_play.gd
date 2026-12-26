@@ -84,7 +84,7 @@ var _diagnostics: _Diagnostics = _Diagnostics.new()
 ## - `origin` (optional): the `Origin` the realtime client sends, `https://host[:port]` without a path
 ##   (default: derived from `base_url`). The environment of the studio must list it among its allowed
 ##   origins. A Web export ignores it: the browser sets `Origin`.
-## - `realtime` (optional): a dictionary with `max_pending_inputs` (1 to 8, default 8) and
+## - `realtime` (optional): a dictionary with `max_pending_inputs` (1 to 32, default 8) and
 ##   `reconnect_base_ms` (100 to 10000, default 1000)
 ## - `transport`, `store`, `clock` (optional): replacements for the defaults
 ## - `socket_factory` (optional): a callable returning a new `OpRealtimeSocket`; `random` (optional): a

@@ -376,7 +376,7 @@ func _on_realtime_state(state: int) -> void:
   server closed an idle link; your scenes are kept, call `connect_realtime()` when the player is back),
   `PROTOCOL`, `LOCAL` (you called `disconnect_realtime()`, or the player signed out) and
   `RECONNECT_EXHAUSTED`.
-- **Settings.** `configure()` takes `"origin"`, and `"realtime": {"max_pending_inputs": 1..8,
+- **Settings.** `configure()` takes `"origin"`, and `"realtime": {"max_pending_inputs": 1..32,
   "reconnect_base_ms": 100..10000}`. Values outside the range are refused, not clamped.
 
 ## Relay rooms

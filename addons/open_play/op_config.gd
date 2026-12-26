@@ -144,7 +144,7 @@ static func realtime_url(base_url: String) -> String:
 ## Reads the `realtime` options of `configure()`.
 ##
 ## [param raw] is `null` (all defaults) or a dictionary with the optional integer keys
-## `max_pending_inputs` (1 to 8, default 8: inputs one subscription may have in flight) and
+## `max_pending_inputs` (1 to 32, default 8: inputs one subscription may have in flight) and
 ## `reconnect_base_ms` (100 to 10000, default 1000: the first reconnect delay). A value outside its range,
 ## of another type, or an unknown key is refused instead of being clamped silently.
 ## Returns `{ok, value ({max_pending_inputs, reconnect_base_ms}), reason}`.
@@ -157,7 +157,7 @@ static func parse_realtime_options(raw: Variant) -> Dictionary:
 	for key in raw:
 		if not settings.has(key):
 			return {"ok": false, "value": settings, "reason": "realtime_option_unknown"}
-	var limits := {"max_pending_inputs": [1, 8], "reconnect_base_ms": [100, 10000]}
+	var limits := {"max_pending_inputs": [1, 32], "reconnect_base_ms": [100, 10000]}
 	for key in limits:
 		if not raw.has(key):
 			continue

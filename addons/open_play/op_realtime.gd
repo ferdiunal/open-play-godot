@@ -274,7 +274,7 @@ const _PROTOCOL_FAILURES := ["binary_message", "invalid_utf8", "subprotocol_mism
 ## Creates the client.
 ##
 ## [param session] is the player session; its base URL gives the WebSocket URL. [param settings] holds
-## `origin` (the `Origin` header, see `OpConfig.derive_origin`), `max_pending_inputs` (1 to 8) and
+## `origin` (the `Origin` header, see `OpConfig.derive_origin`), `max_pending_inputs` (1 to 32) and
 ## `reconnect_base_ms` (100 to 10000). [param clock] provides the time. [param socket_factory] is a
 ## callable returning a new `OpRealtimeSocket` (default: a `WebSocketPeer` socket). [param random] is a
 ## callable returning a number in [0, 1) for the reconnect jitter (default: the engine's generator).
